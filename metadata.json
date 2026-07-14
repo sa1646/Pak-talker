@@ -1,0 +1,6 @@
+{
+  "name": "Pak Talker",
+  "description": "An enterprise-grade, ultra-low latency Internet Walkie-Talkie application with end-to-end encryption, adaptive channel tuning, and real-time presence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
